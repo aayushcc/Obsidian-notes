@@ -1,0 +1,3 @@
+1. What is Data mining? Explain the steps of KDD process briefly.
+	Ans: 
+	Data mining is the process of automatically or semi-automatically analyzing large volumes of data to discover meaningful patterns, correlations, trends, or relationships using statistical, mathematical, and computational techniques. It aims to extract hidden knowledge from raw data to support decision-making, predict future outcomes, and gain valuable insights across various fields such as business, science, and technology.
