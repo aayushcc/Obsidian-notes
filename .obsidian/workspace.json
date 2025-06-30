@@ -4,35 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "e632b47fe3da6053",
+        "id": "ea5d85ae48439727",
         "type": "tabs",
         "children": [
           {
-            "id": "fcc8f093bd148d8e",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "6eaf6c0e3a1cff86",
+            "id": "e59bffeaa86e635e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Major Project/Ideas.md",
+                "file": "2025-06-30 For manliness gains much strength by being challenged. Seneca.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ideas"
+              "title": "2025-06-30 For manliness gains much strength by being challenged. Seneca"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -89,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 268.5
   },
   "right": {
     "id": "117daf3cd62a2857",
@@ -105,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Personal/Daily Stoicism/Direction for job.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -114,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Direction for job"
             }
           },
           {
@@ -170,8 +160,7 @@
               "title": "Plugin no longer active"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -180,6 +169,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "password-protection:Unlock password protection": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -188,53 +178,52 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "6eaf6c0e3a1cff86",
+  "active": "e59bffeaa86e635e",
   "lastOpenFiles": [
-    "Major Project/Advanced COTs.md",
-    "How to use models through API.md",
-    "Major Project/Pasted image 20250517134550.png",
-    "Major Project/Pasted image 20250517134010.png",
-    "Major Project/Pasted image 20250517074452.png",
-    "Major Project/Pasted image 20250517073348.png",
-    "Major Project/Pasted image 20250517073157.png",
-    "Major Project/Pasted image 20250517072925.png",
-    "Major Project/Pasted image 20250517072855.png",
-    "Major Project/Pasted image 20250517072836.png",
-    "Major Project/Pasted image 20250517071005.png",
-    "Major Project/Pasted image 20250517065753.png",
-    "Major Project/Model Limitations.md",
-    "Major Project/Limitations.md",
-    "Major Project/Ideas.md",
-    "Major Project/How to use models through API.md",
-    "Major Project/AI TOPIC.md",
-    "Major Project",
-    "New folder",
-    "Model Limitations.md",
-    "Ideas.md",
-    "Study Notes/Data Mining/Syllabus_DM.pdf",
-    "Study Notes/Data Mining/DM-QN.pdf",
-    "Study Notes/Data Mining/Introduction.md",
-    "Study Notes/Data Mining/Data Mining.md",
-    "Study Notes/Data Mining/1.Introduction.pdf",
-    "Study Notes/Book/Data Mining. Concepts and Techniques, 3rd Edition by Jiawei Han, Micheline Kamber, Jian Pei (z-lib.org).pdf",
-    "Study Notes/Book/Artificial-Intelligence-A-Modern-Approach-3rd-Edition-by-Stuart-J.-Russell-Peter-Norvig-z-lib.org.pdf",
-    "Study Notes/Wireless Communication.md",
-    "Study Notes/Wireless communication-QN.pdf",
-    "Study Notes/The spelled-out intro to neural networks and backpropagation building micrograd.md",
-    "Study Notes/Sylllabus-Organization and Management.md",
-    "Study Notes/Syllabus-Wireless Communication.md",
-    "Study Notes/Syllabus-RF Microwave.md",
-    "Study Notes/Syllabus-DSAP.md",
-    "Study Notes/Syllabus-AI.md",
-    "Study Notes/Routine_082_-BEI-IV-I.pdf",
-    "Study Notes/RF Microwave.md",
-    "Study Notes/RF microwave-QN.pdf",
-    "Study Notes/Organization and Management.md",
-    "Study Notes/DSAP.md",
-    "Study Notes/AI.md",
-    "Personal/Title List.md",
-    "Personal/2025-05-24.md",
+    "Study Notes/DSAP-QN.pdf",
+    "2025-06-30 For manliness gains much strength by being challenged. Seneca.md",
+    "Personal/Freedom and Peace.md",
+    "Code/Setup pytorch with CUDA.md",
     "Personal/Workout.md",
-    "Personal/2025-05-25.md"
+    "Personal/Title List.md",
+    "Personal/Daily Stoicism/2025-06-29  “There is only one way to happiness and that is to cease worrying about things which are beyond the power of our will.”  Epictetus.md",
+    "Personal/Daily Stoicism/2025-06-27 A little flesh, a little breath, and a Reason to rule all – that is myself. Marcus Aurelius.md",
+    "Personal/Daily Stoicism/2025-06-26 Living is the least important activity of the preoccupied man. Seneca.md",
+    "Personal/Daily Stoicism/2025-06-25 To recover your life is within your power; simply view things again as once you viewed them, for your revival rests in that. Marcus Aurelius.md",
+    "Personal/Daily Stoicism/2025-06-13 Show me a man who though sick is happy, who though in danger is happy, who though in prison is happy, and I’ll show you a Stoic. Epictetus.md",
+    "Personal/Daily Stoicism/2025-06-14 The difficulty comes from our lack of confidence. Seneca.md",
+    "Study Notes/DSAP.md",
+    "Personal/Daily Stoicism/2025-06-21 For a man to be proud and high conceited, that he is not proud and high conceited, is of all kind of pride and presumption, the most intolerable.   Marcus Aurelius.md",
+    "Personal/Daily Stoicism/2025-05-24 Choose not to be harmed—and you won’t feel harmed. Don’t feel harmed—and you haven’t been..md",
+    "Personal/Daily Stoicism/2025-05-18 Do not waste the remainder of thy life in thoughts about others, when thou dost not refer thy thoughts to some object of common utility..md",
+    "Personal/Daily Stoicism/2025-05-17 Anger and the sorrow it produces are far more harmful than the things which make us angry..md",
+    "Personal/Daily Stoicism/2025-06-19 Those who lack self-control lead disturbed and tumultuous lives; their crimes are balanced by their fears, and they are never at ease.   Seneca.md",
+    "Personal/Daily Stoicism/2025-06-20 Leisure without books is death, and burial of a man alive.   Seneca.md",
+    "Personal/Daily Stoicism/2025-06-12 Do every act of your life as though it were the very last act of your life..md",
+    "Personal/Daily Stoicism/2025-05-23 He who is brave is free..md",
+    "Code/Using poetry to make a virtual environment.md",
+    "Personal/Daily Stoicism/2025-06-18 If a man knows not to which port he sails, no wind is favorable.   Seneca.md",
+    "Personal/Daily Stoicism/2025-06-17 No one willingly reverts to the past unless all his actions have passed his own censorship, which is never deceived.   Seneca.md",
+    "Personal/Daily Stoicism/7 day self reflection/2025-06-17   Day 1 of 7.md",
+    "Personal/Daily Stoicism/7 day self reflection/Untitled.md",
+    "Personal/Daily Stoicism/7 day self reflection",
+    "Code",
+    "Study Notes/Data Mining/Syllabus_DM.pdf",
+    "Study Notes/Data Mining/1.Introduction.pdf",
+    "Study Notes/Data Mining/2.Data Preprocessing (1).pdf",
+    "Personal/Daily Stoicism",
+    "New folder",
+    "Major Project/Untitled",
+    "Major Project/OLD IDEAS",
+    "Major Project/OLD IDEAS/VS--YouTube-TransformershowLLMsworkexplainedvisuallyDL5-5’35”.jpg",
+    "Major Project/OLD IDEAS/Pasted image 20250516222009.png",
+    "Major Project/OLD IDEAS/Pasted image 20250517072836.png",
+    "Major Project/OLD IDEAS/Pasted image 20250517072855.png",
+    "Major Project/OLD IDEAS/Pasted image 20250517073157.png",
+    "Major Project/OLD IDEAS/Pasted image 20250517074452.png",
+    "Major Project/OLD IDEAS/Pasted image 20250517134550.png",
+    "Major Project/OLD IDEAS/Pasted image 20250517134010.png",
+    "Major Project/OLD IDEAS/Pasted image 20250517073348.png",
+    "Major Project/OLD IDEAS/Pasted image 20250517072925.png"
   ]
 }

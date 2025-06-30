@@ -8,3 +8,5 @@ Youtube:
 [[The spelled-out intro to neural networks and backpropagation building micrograd]]
 
 
+Pre lab assignments:
+[[Task1.pdf]]
