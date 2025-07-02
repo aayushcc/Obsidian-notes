@@ -12,7 +12,7 @@ I'll assume a 3-week sprint length for this example, which would give you roughl
 
 ### **Applying Agile to Your Traffic Management System Project**
 
-**Overall Goal:** Reduce traffic congestion using a lightweight CNN for real-time vehicle detection and a smart algorithm that adjusts signal timings, controlled by an ESP32, and tested via simulation.
+**Overall Goal:** Reduce traffic congestion using a lightweight CNN for real-time vehicle detection and a smart algorithm that adjusts signal timings, controlled by an ESP32, and tested via simulation. Test
 
 ---
 
