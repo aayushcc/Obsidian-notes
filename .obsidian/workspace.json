@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "d9c51c01199f055d",
+        "id": "9c3fec9e4a958c4d",
         "type": "tabs",
         "children": [
           {
-            "id": "ff31e3682d87a1e1",
+            "id": "9e192e1b78f1a2dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personal/Daily Stoicism/2025-07-04 Whatever anyone does or says, I must be emerald and keep my colour. Marcus Aurelius.md",
+                "file": "2025-07-05 Any man, who does not think that what he has is more than ample, is an unhappy man, even if he is the master of the whole world. Seneca.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2025-07-04 Whatever anyone does or says, I must be emerald and keep my colour. Marcus Aurelius"
+              "title": "2025-07-05 Any man, who does not think that what he has is more than ample, is an unhappy man, even if he is the master of the whole world. Seneca"
             }
           }
         ]
@@ -178,10 +178,11 @@
       "password-protection:Unlock password protection": false
     }
   },
-  "active": "ff31e3682d87a1e1",
+  "active": "9e192e1b78f1a2dc",
   "lastOpenFiles": [
-    "Personal/Daily Stoicism/2025-06-18 If a man knows not to which port he sails, no wind is favorable.   Seneca.md",
     "Personal/Daily Stoicism/2025-07-04 Whatever anyone does or says, I must be emerald and keep my colour. Marcus Aurelius.md",
+    "2025-07-05 Any man, who does not think that what he has is more than ample, is an unhappy man, even if he is the master of the whole world. Seneca.md",
+    "Personal/Daily Stoicism/2025-06-18 If a man knows not to which port he sails, no wind is favorable.   Seneca.md",
     "Personal/Daily Stoicism/2025-06-25 To recover your life is within your power; simply view things again as once you viewed them, for your revival rests in that. Marcus Aurelius.md",
     "Personal/Freedom and Peace.md",
     "Personal/Daily Stoicism/2025-05-15 There are a few men whom slavery hold fast, but there are many more who hold fast to slavery..md",
@@ -209,7 +210,6 @@
     "Personal/Daily Stoicism/2025-06-27 A little flesh, a little breath, and a Reason to rule all – that is myself. Marcus Aurelius.md",
     "Personal/Daily Stoicism/2025-06-14 The difficulty comes from our lack of confidence. Seneca.md",
     "Study Notes/DSAP.md",
-    "Personal/Daily Stoicism/2025-06-21 For a man to be proud and high conceited, that he is not proud and high conceited, is of all kind of pride and presumption, the most intolerable.   Marcus Aurelius.md",
     "Personal/Daily Stoicism/7 day self reflection",
     "Code",
     "Study Notes/Data Mining/1.Introduction.pdf",
