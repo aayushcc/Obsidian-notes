@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ac45b5f96023d014",
+        "id": "58aadaf4b00d4b8f",
         "type": "tabs",
         "children": [
           {
-            "id": "4dc403bd899e682d",
+            "id": "73eb0d3c766ed7b5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personal/Daily Stoicism/2025-07-11 Above all, my dear Lucilius, make this your business - learn how to feel joy. Seneca.md",
+                "file": "2025-07-12 Men exist for the sake of one another. Marcus Aurelius.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2025-07-11 Above all, my dear Lucilius, make this your business - learn how to feel joy. Seneca"
+              "title": "2025-07-12 Men exist for the sake of one another. Marcus Aurelius"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 232.5
+    "width": 401.5
   },
   "right": {
     "id": "117daf3cd62a2857",
@@ -178,10 +178,13 @@
       "password-protection:Unlock password protection": false
     }
   },
-  "active": "6dd19a5adbca6965",
+  "active": "73eb0d3c766ed7b5",
   "lastOpenFiles": [
-    "Study Notes/Wireless communication-QN.pdf",
+    "Personal/Daily Stoicism/2025-07-05 Any man, who does not think that what he has is more than ample, is an unhappy man, even if he is the master of the whole world. Seneca.md",
+    "2025-07-12 Men exist for the sake of one another. Marcus Aurelius.md",
+    "Personal/How to git.md",
     "Personal/Daily Stoicism/2025-07-11 Above all, my dear Lucilius, make this your business - learn how to feel joy. Seneca.md",
+    "Study Notes/Wireless communication-QN.pdf",
     "Study Notes/Syllabus-Wireless Communication.md",
     "Study Notes/Wireless Communication.md",
     "Study Notes/RF Microwave.md",
@@ -189,7 +192,6 @@
     "Study Notes/Book/Data Mining. Concepts and Techniques, 3rd Edition by Jiawei Han, Micheline Kamber, Jian Pei (z-lib.org).pdf",
     "Study Notes/Data Mining/Data Mining.md",
     "Personal/Daily Stoicism/2025-07-07 “To love only what happens, what was destined. No greater harmony.” — Marcus Aurelius.md",
-    "Personal/Daily Stoicism/2025-07-05 Any man, who does not think that what he has is more than ample, is an unhappy man, even if he is the master of the whole world. Seneca.md",
     "Personal/Daily Stoicism/2025-07-04 Whatever anyone does or says, I must be emerald and keep my colour. Marcus Aurelius.md",
     "Personal/Daily Stoicism/2025-06-18 If a man knows not to which port he sails, no wind is favorable.   Seneca.md",
     "Personal/Daily Stoicism/2025-06-25 To recover your life is within your power; simply view things again as once you viewed them, for your revival rests in that. Marcus Aurelius.md",
@@ -204,7 +206,6 @@
     "Personal/Daily Stoicism/2025-05-23 He who is brave is free..md",
     "hahahahahah testing alias git push.md",
     "Personal/Daily Stoicism/2025-07-02 Possession of a friend should be with the spirit ->the spirit's never absent -> it sees daily whoever it likes. Seneca.md",
-    "Personal/How to git.md",
     "Personal/Daily Stoicism/2025-07-01 It is a shame when the soul is first to give way in this life, and the body does not give way. Marcus Aurelius.md",
     "Personal/Daily Stoicism/2025-05-19 We abandon nature and surrender to the mob – who are never good advisers in anything, and in this respect as in all others are most inconsistent..md",
     "Personal/Daily Stoicism/2025-06-13 Show me a man who though sick is happy, who though in danger is happy, who though in prison is happy, and I’ll show you a Stoic. Epictetus.md",
