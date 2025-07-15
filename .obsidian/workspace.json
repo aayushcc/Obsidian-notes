@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "17626af0b05c0bc4",
+        "id": "3cf92870875e6929",
         "type": "tabs",
         "children": [
           {
-            "id": "de4fe8bffd9cee87",
+            "id": "d97a3922fb2e88fe",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personal/Daily Stoicism/2025-07-13 Our universe is a sorry little affair unless it has in it something for every age to investigate. Seneca.md",
+                "file": "Study Notes/om/Sylllabus-Organization and Management.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2025-07-13 Our universe is a sorry little affair unless it has in it something for every age to investigate. Seneca"
+              "title": "Sylllabus-Organization and Management"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 401.5
+    "width": 200
   },
   "right": {
     "id": "117daf3cd62a2857",
@@ -178,25 +178,37 @@
       "password-protection:Unlock password protection": false
     }
   },
-  "active": "de4fe8bffd9cee87",
+  "active": "d97a3922fb2e88fe",
   "lastOpenFiles": [
-    "Personal/Daily Stoicism/2025-07-12 Men exist for the sake of one another. Marcus Aurelius.md",
+    "Study Notes/The spelled-out intro to neural networks and backpropagation building micrograd.md",
+    "Study Notes/om/Sylllabus-Organization and Management.md",
+    "Study Notes/Wireless/Syllabus-Wireless Communication.md",
+    "Study Notes/Wireless",
+    "Study Notes/AI/Syllabus-AI.md",
+    "Study Notes/Routine_082_-BEI-IV-I.pdf",
+    "Study Notes/Pasted image 20250512160635.png",
+    "Study Notes/Pasted image 20250512155958.png",
+    "Study Notes/Lab/AI/Task2.pdf",
+    "Study Notes/om",
+    "Study Notes/RF",
+    "Study Notes/DASP",
+    "Study Notes/Lab/AI/Task1.pdf",
+    "Study Notes/AI/AI.md",
+    "Study Notes/AI/AI-Q.pdf",
+    "2025-07-14 Your days are numbered. Use them to throw open the windows of your soul to the sun. If you do not, the sun will soon set, and you with it. Marcus Aurelius.md",
+    "Study Notes/Wireless/Wireless communication-QN.pdf",
+    "Study Notes/Wireless/Wireless Communication.md",
     "Personal/Daily Stoicism/2025-07-13 Our universe is a sorry little affair unless it has in it something for every age to investigate. Seneca.md",
+    "Personal/Daily Stoicism/2025-07-12 Men exist for the sake of one another. Marcus Aurelius.md",
     "Major Project/Project description.md",
     "Major Project/Methodology.md",
     "Major Project/About our project.md",
     "Major Project/Refrences.md",
-    "Study Notes/AI/AI-Q.pdf",
-    "Study Notes/AI/AI.md",
     "Personal/Daily Stoicism/2025-07-05 Any man, who does not think that what he has is more than ample, is an unhappy man, even if he is the master of the whole world. Seneca.md",
     "Personal/How to git.md",
     "Personal/Daily Stoicism/2025-07-11 Above all, my dear Lucilius, make this your business - learn how to feel joy. Seneca.md",
-    "Study Notes/Wireless communication-QN.pdf",
-    "Study Notes/Syllabus-Wireless Communication.md",
-    "Study Notes/Wireless Communication.md",
-    "Study Notes/RF Microwave.md",
-    "Study Notes/DSAP-QN.pdf",
-    "Study Notes/Book/Data Mining. Concepts and Techniques, 3rd Edition by Jiawei Han, Micheline Kamber, Jian Pei (z-lib.org).pdf",
+    "Study Notes/RF/RF Microwave.md",
+    "Study Notes/DASP/DSAP-QN.pdf",
     "Study Notes/Data Mining/Data Mining.md",
     "Personal/Daily Stoicism/2025-07-07 “To love only what happens, what was destined. No greater harmony.” — Marcus Aurelius.md",
     "Personal/Daily Stoicism/2025-07-04 Whatever anyone does or says, I must be emerald and keep my colour. Marcus Aurelius.md",
@@ -205,17 +217,6 @@
     "Personal/Freedom and Peace.md",
     "Personal/Daily Stoicism/2025-05-15 There are a few men whom slavery hold fast, but there are many more who hold fast to slavery..md",
     "Personal/Daily Stoicism/2025-05-18 Do not waste the remainder of thy life in thoughts about others, when thou dost not refer thy thoughts to some object of common utility..md",
-    "Personal/Daily Stoicism/2025-05-17 Anger and the sorrow it produces are far more harmful than the things which make us angry..md",
-    "Personal/Daily Stoicism/2025-05-16 Don't put your purpose in one place and expect to see progress made somewhere else..md",
-    "Personal/Daily Stoicism/2025-07-03 It is a universal law — have no illusion — that every creature alive is attached to nothing so much as to its own self-interest. Epictetus.md",
-    "Study Notes/Data Mining/Syllabus_DM.pdf",
-    "Study Notes/Data Mining/2.Data Preprocessing (1).pdf",
-    "Personal/Daily Stoicism/2025-05-23 He who is brave is free..md",
-    "hahahahahah testing alias git push.md",
-    "Study Notes/Data Mining/DM-QN.pdf",
-    "Personal/Daily Stoicism/7 day self reflection",
-    "Code",
-    "Study Notes/Data Mining/1.Introduction.pdf",
     "Major Project/OLD IDEAS/VS--YouTube-TransformershowLLMsworkexplainedvisuallyDL5-5’35”.jpg",
     "Major Project/OLD IDEAS/Pasted image 20250516222009.png",
     "Major Project/OLD IDEAS/Pasted image 20250517072836.png",
@@ -223,8 +224,6 @@
     "Major Project/OLD IDEAS/Pasted image 20250517073157.png",
     "Major Project/OLD IDEAS/Pasted image 20250517074452.png",
     "Major Project/OLD IDEAS/Pasted image 20250517134550.png",
-    "Major Project/OLD IDEAS/Pasted image 20250517134010.png",
-    "Major Project/OLD IDEAS/Pasted image 20250517073348.png",
-    "Major Project/OLD IDEAS/Pasted image 20250517072925.png"
+    "Major Project/OLD IDEAS/Pasted image 20250517134010.png"
   ]
 }
