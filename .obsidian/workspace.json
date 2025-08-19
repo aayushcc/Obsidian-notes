@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "0cde74f0e6b3ce60",
+        "id": "6ba1109b18561f5e",
         "type": "tabs",
         "children": [
           {
-            "id": "07e42533ac770c4c",
+            "id": "d6339065e79008b6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personal/Daily Stoicism/2025-07-17 Every man, when he first sees light, is commanded to be content with milk and rags. Such is our beginning, and yet kingdoms are all too small for us! Seneca.md",
+                "file": "IV-I/RF and Microwave Engineering/Syllabus-RF Microwave.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2025-07-17 Every man, when he first sees light, is commanded to be content with milk and rags. Such is our beginning, and yet kingdoms are all too small for us! Seneca"
+              "title": "Syllabus-RF Microwave"
             }
           }
         ]
@@ -156,8 +156,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "lucide-file",
-              "title": "Plugin no longer active"
+              "icon": "lucide-ghost",
+              "title": "calendar"
             }
           }
         ]
@@ -169,6 +169,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -178,10 +179,10 @@
       "password-protection:Unlock password protection": false
     }
   },
-  "active": "6dd19a5adbca6965",
+  "active": "d6339065e79008b6",
   "lastOpenFiles": [
-    "Personal/Daily Stoicism/2025-07-05 Any man, who does not think that what he has is more than ample, is an unhappy man, even if he is the master of the whole world. Seneca.md",
     "Personal/Daily Stoicism/2025-07-17 Every man, when he first sees light, is commanded to be content with milk and rags. Such is our beginning, and yet kingdoms are all too small for us! Seneca.md",
+    "Personal/Daily Stoicism/2025-07-05 Any man, who does not think that what he has is more than ample, is an unhappy man, even if he is the master of the whole world. Seneca.md",
     "Study Notes/RF/RF microwave-QN.pdf",
     "Study Notes/RF/Syllabus-RF Microwave.md",
     "Study Notes/RF/RF Microwave.md",
