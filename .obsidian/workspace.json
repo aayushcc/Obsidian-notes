@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "a898117eca45779b",
+        "id": "3b153f0f758c4a21",
         "type": "tabs",
         "children": [
           {
-            "id": "118aa107bbfe9977",
+            "id": "9fb25e5e0013540f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IV-I/om/Sylllabus-Organization and Management.md",
+                "file": "Major Project/Strategic approach 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sylllabus-Organization and Management"
+              "title": "Strategic approach 1"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 596.5
+    "width": 279.5
   },
   "right": {
     "id": "117daf3cd62a2857",
@@ -179,8 +179,14 @@
       "password-protection:Unlock password protection": false
     }
   },
-  "active": "118aa107bbfe9977",
+  "active": "9fb25e5e0013540f",
   "lastOpenFiles": [
+    "Major Project/Refrences.md",
+    "Major Project/Strategic approach 1.md",
+    "Major Project/Project description.md",
+    "Major Project/Methodology.md",
+    "Major Project/About our project.md",
+    "IV-I/om/Sylllabus-Organization and Management.md",
     "IV-I/Artificial Intelligence (AI)/Syllabus-AI.md",
     "IV-I/RF and Microwave Engineering/Syllabus-RF Microwave.md",
     "Personal/Daily Stoicism/2025-07-17 Every man, when he first sees light, is commanded to be content with milk and rags. Such is our beginning, and yet kingdoms are all too small for us! Seneca.md",
@@ -209,16 +215,10 @@
     "Study Notes/Wireless/Wireless Communication.md",
     "Personal/Daily Stoicism/2025-07-13 Our universe is a sorry little affair unless it has in it something for every age to investigate. Seneca.md",
     "Personal/Daily Stoicism/2025-07-12 Men exist for the sake of one another. Marcus Aurelius.md",
-    "Major Project/Project description.md",
-    "Major Project/Methodology.md",
-    "Major Project/About our project.md",
-    "Major Project/Refrences.md",
     "Personal/How to git.md",
     "Personal/Daily Stoicism/2025-07-11 Above all, my dear Lucilius, make this your business - learn how to feel joy. Seneca.md",
     "Study Notes/Data Mining/Data Mining.md",
     "Personal/Daily Stoicism/2025-07-07 “To love only what happens, what was destined. No greater harmony.” — Marcus Aurelius.md",
-    "Personal/Daily Stoicism/2025-07-04 Whatever anyone does or says, I must be emerald and keep my colour. Marcus Aurelius.md",
-    "Personal/Daily Stoicism/2025-06-18 If a man knows not to which port he sails, no wind is favorable.   Seneca.md",
     "Major Project/OLD IDEAS/VS--YouTube-TransformershowLLMsworkexplainedvisuallyDL5-5’35”.jpg",
     "Major Project/OLD IDEAS/Pasted image 20250516222009.png",
     "Major Project/OLD IDEAS/Pasted image 20250517072836.png",
