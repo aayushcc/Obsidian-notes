@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "3b153f0f758c4a21",
+        "id": "baeb09839a3dc72f",
         "type": "tabs",
         "children": [
           {
-            "id": "9fb25e5e0013540f",
+            "id": "d9f49bf484534af9",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -179,10 +179,11 @@
       "password-protection:Unlock password protection": false
     }
   },
-  "active": "9fb25e5e0013540f",
+  "active": "d9f49bf484534af9",
   "lastOpenFiles": [
-    "Major Project/Refrences.md",
+    "Major Project/Accounts colab workspaces.md",
     "Major Project/Strategic approach 1.md",
+    "Major Project/Refrences.md",
     "Major Project/Project description.md",
     "Major Project/Methodology.md",
     "Major Project/About our project.md",
@@ -218,7 +219,6 @@
     "Personal/How to git.md",
     "Personal/Daily Stoicism/2025-07-11 Above all, my dear Lucilius, make this your business - learn how to feel joy. Seneca.md",
     "Study Notes/Data Mining/Data Mining.md",
-    "Personal/Daily Stoicism/2025-07-07 “To love only what happens, what was destined. No greater harmony.” — Marcus Aurelius.md",
     "Major Project/OLD IDEAS/VS--YouTube-TransformershowLLMsworkexplainedvisuallyDL5-5’35”.jpg",
     "Major Project/OLD IDEAS/Pasted image 20250516222009.png",
     "Major Project/OLD IDEAS/Pasted image 20250517072836.png",
