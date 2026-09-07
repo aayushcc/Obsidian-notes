@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "c34fe06217865bf1",
+        "id": "45202e771be06765",
         "type": "tabs",
         "children": [
           {
-            "id": "8d9ddee3c3188947",
+            "id": "d2e14b859070898f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Personal/How to git.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "How to git"
             }
           }
         ]
@@ -37,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -175,8 +181,12 @@
       "password-protection:Unlock password protection": false
     }
   },
-  "active": "8d9ddee3c3188947",
+  "active": "d2e14b859070898f",
   "lastOpenFiles": [
+    "Personal/How to git.md",
+    "Code/Setup pytorch with CUDA.md",
+    "Code/Using poetry to make a virtual environment.md",
+    "Code/Commands.md",
     "Major Project/Strategic approach 1.md",
     "Major Project/Accounts colab workspaces.md",
     "Major Project/Refrences.md",
@@ -211,10 +221,6 @@
     "Personal/Daily Stoicism/2025-07-14 Your days are numbered. Use them to throw open the windows of your soul to the sun. If you do not, the sun will soon set, and you with it. Marcus Aurelius.md",
     "Study Notes/Wireless/Wireless Communication.md",
     "Personal/Daily Stoicism/2025-07-13 Our universe is a sorry little affair unless it has in it something for every age to investigate. Seneca.md",
-    "Personal/Daily Stoicism/2025-07-12 Men exist for the sake of one another. Marcus Aurelius.md",
-    "Personal/How to git.md",
-    "Personal/Daily Stoicism/2025-07-11 Above all, my dear Lucilius, make this your business - learn how to feel joy. Seneca.md",
-    "Study Notes/Data Mining/Data Mining.md",
     "Major Project/OLD IDEAS/VS--YouTube-TransformershowLLMsworkexplainedvisuallyDL5-5’35”.jpg",
     "Major Project/OLD IDEAS/Pasted image 20250516222009.png",
     "Major Project/OLD IDEAS/Pasted image 20250517072836.png",
