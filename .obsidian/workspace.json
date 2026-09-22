@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "45202e771be06765",
+        "id": "9ec3a67c32385b45",
         "type": "tabs",
         "children": [
           {
-            "id": "d2e14b859070898f",
+            "id": "e100a4f88a9fe858",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Personal/How to git.md",
-                "mode": "source",
-                "source": false
+                "file": "Cybersecurity/Pasted image 20260919114021.png"
               },
-              "icon": "lucide-file",
-              "title": "How to git"
+              "icon": "lucide-image",
+              "title": "Pasted image 20260919114021"
             }
           }
         ]
@@ -181,12 +179,21 @@
       "password-protection:Unlock password protection": false
     }
   },
-  "active": "d2e14b859070898f",
+  "active": "e100a4f88a9fe858",
   "lastOpenFiles": [
-    "Personal/How to git.md",
-    "Code/Setup pytorch with CUDA.md",
+    "Cybersecurity/OSI Model.md",
+    "Cybersecurity/Linux file permission.md",
     "Code/Using poetry to make a virtual environment.md",
+    "Code/Setup pytorch with CUDA.md",
     "Code/Commands.md",
+    "Pasted image 20260919181305.png",
+    "Pasted image 20260919174411.png",
+    "Cybersecurity/Pasted image 20260919114021.png",
+    "Commands.md",
+    "Cybersecurity",
+    "Personal/How to git.md",
+    "Personal/Daily Stoicism/Direction for job.md",
+    "nmap",
     "Major Project/Strategic approach 1.md",
     "Major Project/Accounts colab workspaces.md",
     "Major Project/Refrences.md",
@@ -215,19 +222,10 @@
     "Study Notes/Lab/AI/Task2.pdf",
     "Study Notes/om",
     "Study Notes/RF",
-    "Study Notes/DSAP",
-    "Study Notes/Lab/AI/Task1.pdf",
-    "Study Notes/AI/AI.md",
-    "Personal/Daily Stoicism/2025-07-14 Your days are numbered. Use them to throw open the windows of your soul to the sun. If you do not, the sun will soon set, and you with it. Marcus Aurelius.md",
-    "Study Notes/Wireless/Wireless Communication.md",
-    "Personal/Daily Stoicism/2025-07-13 Our universe is a sorry little affair unless it has in it something for every age to investigate. Seneca.md",
     "Major Project/OLD IDEAS/VS--YouTube-TransformershowLLMsworkexplainedvisuallyDL5-5’35”.jpg",
     "Major Project/OLD IDEAS/Pasted image 20250516222009.png",
     "Major Project/OLD IDEAS/Pasted image 20250517072836.png",
     "Major Project/OLD IDEAS/Pasted image 20250517072855.png",
-    "Major Project/OLD IDEAS/Pasted image 20250517073157.png",
-    "Major Project/OLD IDEAS/Pasted image 20250517074452.png",
-    "Major Project/OLD IDEAS/Pasted image 20250517134550.png",
-    "Major Project/OLD IDEAS/Pasted image 20250517134010.png"
+    "Major Project/OLD IDEAS/Pasted image 20250517073157.png"
   ]
 }

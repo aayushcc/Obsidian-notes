@@ -1,0 +1,13 @@
+- List files: ls
+- partition disk: "fdisk -l" easier one: "cfdisk"
+- to unmount drive "sudo umount /dev/partition name" eg:/dev/sda1, sda1 is technically a partition, sda is the disk
+- to format with filesystem: "sudo mkfs.vfat -I /dev/diskname" vfat is the filesystem and -I means use the whole drive, no numbers btw, the main dude /dev/sda
+- flash: "sudo dd bs=5M if=isofile.iso of=/dev/diskname status=progress"
+- create file (empty): touch style.css
+- make script executable: chmod +x script.sh
+- remove directory: sudo rmdir
+- remove directory even if files are inside: sudo rm -rf 
+- remove application:sudo pacman -R appname
+- see if a process is running: pgrep -a process_or_app_name
+- record a keystroke or mouse movement: wev
+- 
