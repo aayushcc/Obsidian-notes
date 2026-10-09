@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "9ec3a67c32385b45",
+        "id": "7f6904cdbc06b42a",
         "type": "tabs",
         "children": [
           {
-            "id": "e100a4f88a9fe858",
+            "id": "b0eca0c627cf0100",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Cybersecurity/Pasted image 20260919114021.png"
+                "file": "calestia installation.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20260919114021"
+              "icon": "lucide-file",
+              "title": "calestia installation"
             }
           }
         ]
@@ -78,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 279.5
+    "width": 245.69791793823242
   },
   "right": {
     "id": "117daf3cd62a2857",
@@ -179,16 +181,23 @@
       "password-protection:Unlock password protection": false
     }
   },
-  "active": "e100a4f88a9fe858",
+  "active": "b0eca0c627cf0100",
   "lastOpenFiles": [
+    "Cybersecurity/Ports.md",
+    "calestia installation.md",
+    "Pasted image 20260919114021.png",
+    "Cybersecurity/TCP_IP.md",
     "Cybersecurity/OSI Model.md",
+    "Pasted image 20260923215200.png",
+    "2026-09-23-212005_hyprshot.png",
+    "Pasted image 20260923212244.png",
+    "Pasted image 20260919181305.png",
+    "Pasted image 20260919174411.png",
     "Cybersecurity/Linux file permission.md",
+    "Code/How to git.md",
     "Code/Using poetry to make a virtual environment.md",
     "Code/Setup pytorch with CUDA.md",
     "Code/Commands.md",
-    "Pasted image 20260919181305.png",
-    "Pasted image 20260919174411.png",
-    "Cybersecurity/Pasted image 20260919114021.png",
     "Commands.md",
     "Cybersecurity",
     "Personal/How to git.md",
@@ -211,11 +220,7 @@
     "Study Notes/Data Mining/DM-QN.pdf",
     "Study Notes/AI/AI-Q.pdf",
     "Personal/Daily Stoicism/2025-07-15 The bravest sight in the world is to see a great man struggling against adversity. Seneca.md",
-    "Study Notes/om/Sylllabus-Organization and Management.md",
-    "Study Notes/The spelled-out intro to neural networks and backpropagation building micrograd.md",
-    "Study Notes/Wireless/Syllabus-Wireless Communication.md",
     "Study Notes/Wireless",
-    "Study Notes/AI/Syllabus-AI.md",
     "Study Notes/Routine_082_-BEI-IV-I.pdf",
     "Study Notes/Pasted image 20250512160635.png",
     "Study Notes/Pasted image 20250512155958.png",
@@ -223,9 +228,6 @@
     "Study Notes/om",
     "Study Notes/RF",
     "Major Project/OLD IDEAS/VS--YouTube-TransformershowLLMsworkexplainedvisuallyDL5-5’35”.jpg",
-    "Major Project/OLD IDEAS/Pasted image 20250516222009.png",
-    "Major Project/OLD IDEAS/Pasted image 20250517072836.png",
-    "Major Project/OLD IDEAS/Pasted image 20250517072855.png",
-    "Major Project/OLD IDEAS/Pasted image 20250517073157.png"
+    "Major Project/OLD IDEAS/Pasted image 20250516222009.png"
   ]
 }
