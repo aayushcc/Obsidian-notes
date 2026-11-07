@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "7f6904cdbc06b42a",
+        "id": "183c0de428bfd85e",
         "type": "tabs",
         "children": [
           {
-            "id": "b0eca0c627cf0100",
+            "id": "93e83065f89e73f0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "calestia installation.md",
-                "mode": "source",
-                "source": false
+                "file": "Imported files/Pasted image 20261106215558.png"
               },
-              "icon": "lucide-file",
-              "title": "calestia installation"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261106215558"
             }
           }
         ]
@@ -181,53 +179,53 @@
       "password-protection:Unlock password protection": false
     }
   },
-  "active": "b0eca0c627cf0100",
+  "active": "93e83065f89e73f0",
   "lastOpenFiles": [
+    "Imported files/Pasted image 20261106165116.png",
+    "Imported files/Pasted image 20261106132234.png",
+    "Imported files/Pasted image 20261106131026.png",
+    "Imported files/Pasted image 20261106130633.png",
+    "Imported files/Pasted image 20261106130329.png",
+    "Imported files/Pasted image 20260923215200.png",
+    "Imported files/Pasted image 20260919181305.png",
+    "Imported files/Pasted image 20260919174411.png",
+    "Imported files/Pasted image 20260919114021.png",
+    "Imported files/2026-09-23-212005_hyprshot.png",
+    "Imported files/Pasted image 20260923212244.png",
+    "Job.md",
+    "Cybersecurity/tcpdump.md",
+    "Cybersecurity/awk.md",
     "Cybersecurity/Ports.md",
-    "calestia installation.md",
-    "Pasted image 20260919114021.png",
+    "Cybersecurity/TCP.md",
     "Cybersecurity/TCP_IP.md",
+    "Cybersecurity/cut.md",
+    "Cybersecurity/ICMP.md",
     "Cybersecurity/OSI Model.md",
-    "Pasted image 20260923215200.png",
-    "2026-09-23-212005_hyprshot.png",
-    "Pasted image 20260923212244.png",
-    "Pasted image 20260919181305.png",
-    "Pasted image 20260919174411.png",
     "Cybersecurity/Linux file permission.md",
-    "Code/How to git.md",
-    "Code/Using poetry to make a virtual environment.md",
-    "Code/Setup pytorch with CUDA.md",
     "Code/Commands.md",
-    "Commands.md",
-    "Cybersecurity",
+    "Code/How to git.md",
+    "Code/Setup pytorch with CUDA.md",
+    "Code/Using poetry to make a virtual environment.md",
+    "Entry Job/Skills to get an entry level job.md",
     "Personal/How to git.md",
+    "Personal/Commands.md",
+    "Personal/CachyOS Caelestia.md",
+    "Style_Lessons in Clarity and Grace/Untitled.md",
+    "Style_Lessons in Clarity and Grace",
+    "Imported files",
+    "Personal/Daily Stoicism/2025-05-19 We abandon nature and surrender to the mob – who are never good advisers in anything, and in this respect as in all others are most inconsistent..md",
+    "Entry Job",
+    "calestia installation.md",
+    "Cybersecurity",
     "Personal/Daily Stoicism/Direction for job.md",
     "nmap",
     "Major Project/Strategic approach 1.md",
     "Major Project/Accounts colab workspaces.md",
     "Major Project/Refrences.md",
-    "Major Project/Project description.md",
-    "Major Project/Methodology.md",
-    "Major Project/About our project.md",
-    "IV-I/om/Sylllabus-Organization and Management.md",
-    "IV-I/Artificial Intelligence (AI)/Syllabus-AI.md",
-    "IV-I/RF and Microwave Engineering/Syllabus-RF Microwave.md",
-    "Personal/Daily Stoicism/2025-07-17 Every man, when he first sees light, is commanded to be content with milk and rags. Such is our beginning, and yet kingdoms are all too small for us! Seneca.md",
-    "Personal/Daily Stoicism/2025-07-05 Any man, who does not think that what he has is more than ample, is an unhappy man, even if he is the master of the whole world. Seneca.md",
     "Study Notes/RF/RF microwave-QN.pdf",
-    "Study Notes/RF/Syllabus-RF Microwave.md",
-    "Study Notes/RF/RF Microwave.md",
     "Study Notes/Data Mining/DM-QN.pdf",
     "Study Notes/AI/AI-Q.pdf",
-    "Personal/Daily Stoicism/2025-07-15 The bravest sight in the world is to see a great man struggling against adversity. Seneca.md",
     "Study Notes/Wireless",
-    "Study Notes/Routine_082_-BEI-IV-I.pdf",
-    "Study Notes/Pasted image 20250512160635.png",
-    "Study Notes/Pasted image 20250512155958.png",
-    "Study Notes/Lab/AI/Task2.pdf",
-    "Study Notes/om",
-    "Study Notes/RF",
-    "Major Project/OLD IDEAS/VS--YouTube-TransformershowLLMsworkexplainedvisuallyDL5-5’35”.jpg",
-    "Major Project/OLD IDEAS/Pasted image 20250516222009.png"
+    "Study Notes/Routine_082_-BEI-IV-I.pdf"
   ]
 }

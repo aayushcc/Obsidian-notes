@@ -11,3 +11,7 @@ Simply go to the folder and pull
 android: 
 1. cd ~/storage/emulated/0/Obsidian-notes
 2. gut pull
+
+Clone (using SSH, only the current version):
+git clone --depth 1 https://github.com/user/repo.git
+
