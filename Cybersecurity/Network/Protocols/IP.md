@@ -1,0 +1,2 @@
+- An IP address consists of four bytes and has a rigid hierarchical structure. An IP address looks like 121.7.106.83, where each period separates one of the bytes expressed in decimal notation from 0 to 255. 
+- An IP address is hierarchical because as we scan the address from left to right, we obtain more and more specific information about where the host is located in the Internet.

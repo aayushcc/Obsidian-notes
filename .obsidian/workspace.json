@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "183c0de428bfd85e",
+        "id": "97bb80408e7a1fe0",
         "type": "tabs",
         "children": [
           {
-            "id": "93e83065f89e73f0",
+            "id": "f94bd1f1840e4395",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Imported files/Pasted image 20261106215558.png"
+                "file": "Transport Layer.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261106215558"
+              "icon": "lucide-file",
+              "title": "Transport Layer"
             }
           }
         ]
@@ -53,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "path:",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -179,53 +181,52 @@
       "password-protection:Unlock password protection": false
     }
   },
-  "active": "93e83065f89e73f0",
+  "active": "f94bd1f1840e4395",
   "lastOpenFiles": [
-    "Imported files/Pasted image 20261106165116.png",
-    "Imported files/Pasted image 20261106132234.png",
-    "Imported files/Pasted image 20261106131026.png",
-    "Imported files/Pasted image 20261106130633.png",
-    "Imported files/Pasted image 20261106130329.png",
-    "Imported files/Pasted image 20260923215200.png",
-    "Imported files/Pasted image 20260919181305.png",
-    "Imported files/Pasted image 20260919174411.png",
-    "Imported files/Pasted image 20260919114021.png",
-    "Imported files/2026-09-23-212005_hyprshot.png",
-    "Imported files/Pasted image 20260923212244.png",
-    "Job.md",
-    "Cybersecurity/tcpdump.md",
-    "Cybersecurity/awk.md",
-    "Cybersecurity/Ports.md",
-    "Cybersecurity/TCP.md",
-    "Cybersecurity/TCP_IP.md",
-    "Cybersecurity/cut.md",
-    "Cybersecurity/ICMP.md",
-    "Cybersecurity/OSI Model.md",
+    "Imported files/Pasted image 20261109170851.png",
     "Cybersecurity/Linux file permission.md",
-    "Code/Commands.md",
-    "Code/How to git.md",
-    "Code/Setup pytorch with CUDA.md",
-    "Code/Using poetry to make a virtual environment.md",
-    "Entry Job/Skills to get an entry level job.md",
-    "Personal/How to git.md",
+    "Cybersecurity/Network/Protocols/HTTP.md",
+    "Cybersecurity/Network/TCP_IP.md",
+    "Cybersecurity/Network/Ports.md",
+    "Cybersecurity/Network/OSI Model Overview.md",
+    "Cybersecurity/Network/DNS.md",
+    "Cybersecurity/Network/Protocols/TCP.md",
+    "Cybersecurity/Network/Protocols/IP.md",
+    "Cybersecurity/Network/Protocols/ICMP.md",
+    "Transport Layer.md",
+    "Cybersecurity/Network/Application Layer.md",
+    "Cybersecurity/Network/Untitled.md",
+    "Imported files/Pasted image 20261109222733.png",
+    "Imported files/Pasted image 20261109221837.png",
+    "Imported files/Pasted image 20261109185443.png",
+    "Imported files/Pasted image 20261109171500.png",
+    "Imported files/Pasted image 20261109171436.png",
+    "Imported files/Pasted image 20261109170947.png",
+    "Imported files/Pasted image 20261108190113.png",
+    "HTTP/HTTPS.md",
+    "Cybersecurity/commands/cut.md",
+    "Cybersecurity/Network",
+    "Cybersecurity/commands/awk.md",
+    "Cybersecurity/commands",
+    "Cybersecurity/tools/tcpdump.md",
+    "Cybersecurity/tools",
     "Personal/Commands.md",
     "Personal/CachyOS Caelestia.md",
+    "Imported files/Pasted image 20261108190517.png",
+    "Imported files/Pasted image 20261108190155.png",
+    "HTTP",
+    "Personal/How to git.md",
     "Style_Lessons in Clarity and Grace/Untitled.md",
+    "Code/Commands.md",
+    "Code/How to git.md",
+    "Cybersecurity/Network/Protocols",
+    "Code/Using poetry to make a virtual environment.md",
+    "Code/Setup pytorch with CUDA.md",
+    "Job.md",
     "Style_Lessons in Clarity and Grace",
     "Imported files",
-    "Personal/Daily Stoicism/2025-05-19 We abandon nature and surrender to the mob – who are never good advisers in anything, and in this respect as in all others are most inconsistent..md",
     "Entry Job",
-    "calestia installation.md",
     "Cybersecurity",
-    "Personal/Daily Stoicism/Direction for job.md",
-    "nmap",
-    "Major Project/Strategic approach 1.md",
-    "Major Project/Accounts colab workspaces.md",
-    "Major Project/Refrences.md",
-    "Study Notes/RF/RF microwave-QN.pdf",
-    "Study Notes/Data Mining/DM-QN.pdf",
-    "Study Notes/AI/AI-Q.pdf",
-    "Study Notes/Wireless",
-    "Study Notes/Routine_082_-BEI-IV-I.pdf"
+    "nmap"
   ]
 }

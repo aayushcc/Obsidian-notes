@@ -10,4 +10,3 @@
 - remove application:sudo pacman -R appname
 - see if a process is running: pgrep -a process_or_app_name
 - record a keystroke or mouse movement: wev
-- 
