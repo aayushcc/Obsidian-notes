@@ -69,7 +69,8 @@ that contain the objects
 - The Web follows the client-server application architecture.
     
 - A Web server is continuously available (always on), typically has a fixed IP address, and serves requests from potentially millions of browsers.
-## HTTP with Non-Persistent Connections
+
+## HTTP with Non-Persistent Connections (not normal or popular, not usually used)
 
 Example: A webpage consists of 1 HTML file and 10 JPEG images, all stored on the same server.
 
@@ -146,7 +147,7 @@ Approximate response time
 
 Transmission time — Server's transmission of the requested object
 
-### 3. HTTP with Persistent Connections
+### 3. HTTP with Persistent Connections (more used)
 
 Problem with non-persistent connections:
 
@@ -245,12 +246,12 @@ Additional information that helps the server process the request.
 
 Using the example request:
 
-|Header|Purpose|
-|---|---|
-|`Host`|Specifies the hostname where the requested object resides. Required in HTTP/1.1; useful for Web proxy caches.|
-|`Connection: close`|Requests that the server close the TCP connection after sending the response (no persistent connection).|
-|`User-Agent`|Identifies the client/browser type. Allows servers to provide different versions of an object to different browsers.|
-|`Accept-Language`|Specifies the client's preferred language. Server sends that language version if available; otherwise, its default version.|
+| Header              | Purpose                                                                                                                     |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| `Host`              | Specifies the hostname where the requested object resides. Required in HTTP/1.1; useful for Web proxy caches.               |
+| `Connection: close` | Requests that the server close the TCP connection after sending the response (no persistent connection).                    |
+| `User-Agent`        | Identifies the client/browser type. Allows servers to provide different versions of an object to different browsers.        |
+| `Accept-Language`   | Specifies the client's preferred language. Server sends that language version if available; otherwise, its default version. |
 
 Content negotiation: HTTP mechanisms that allow clients and servers to agree on suitable content characteristics, such as language.
 
@@ -339,14 +340,14 @@ Example: `HTTP/1.1 200 OK`
 
 Using the example response:
 
-|Header|Purpose|
-|---|---|
-|`Connection: close`|Informs the client that the server will close the TCP connection after sending the response.|
-|`Date`|Date and time when the response was created and sent, not when the object was created or modified.|
-|`Server`|Identifies the web server software that generated the response (e.g., Apache).|
-|`Last-Modified`|Indicates when the requested object was last modified or created. Important for caching.|
-|`Content-Length`|Specifies the size of the object in bytes.|
-|`Content-Type`|Specifies the media type of the object in the entity body (e.g., `text/html`). The actual content type is determined by this header, not the file extension.|
+| Header              | Purpose                                                                                                                                                                                                                                       |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Connection: close` | Informs the client that the server will close the TCP connection after sending the response.                                                                                                                                                  |
+| `Date`              | Date and time when the response was created and sent, not when the object was created or modified.                                                                                                                                            |
+| `Server`            | Identifies the web server software that generated the response (e.g., Apache).- **Apache/2.2.3:** The web server software and its reported version.<br>- **(CentOS):** The operating-system identification associated with that Apache build. |
+| `Last-Modified`     | Indicates when the requested object was last modified or created. Important for caching.                                                                                                                                                      |
+| `Content-Length`    | Specifies the size of the object in bytes.                                                                                                                                                                                                    |
+| `Content-Type`      | Specifies the media type of the object in the entity body (e.g., `text/html`). The actual content type is determined by this header, not the file extension.                                                                                  |
 
 Caching: `Last-Modified` helps browsers and proxy servers determine whether a cached object is still up to date.
 

@@ -4,24 +4,53 @@
     "type": "split",
     "children": [
       {
-        "id": "97bb80408e7a1fe0",
+        "id": "79739275cf51e72b",
         "type": "tabs",
         "children": [
           {
-            "id": "f94bd1f1840e4395",
+            "id": "9bf990a96bf68aff",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Transport Layer.md",
+                "file": "Cybersecurity/Network/Protocols/TCP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Transport Layer"
+              "title": "TCP"
+            }
+          },
+          {
+            "id": "b6e945c97a63ab75",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cybersecurity/Network/Protocols/TCP.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TCP"
+            }
+          },
+          {
+            "id": "fa152b7bd4eb8756",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cybersecurity/Network/Ports.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ports"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -80,7 +109,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 245.69791793823242
+    "width": 200
   },
   "right": {
     "id": "117daf3cd62a2857",
@@ -96,7 +125,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Personal/Daily Stoicism/Direction for job.md",
+                "file": "Cybersecurity/Network/Protocols/TCP.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,7 +135,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Direction for job"
+              "title": "Backlinks"
             }
           },
           {
@@ -178,23 +207,32 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "password-protection:Unlock password protection": false
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "f94bd1f1840e4395",
+  "active": "b6e945c97a63ab75",
   "lastOpenFiles": [
-    "Imported files/Pasted image 20261109170851.png",
-    "Cybersecurity/Linux file permission.md",
-    "Cybersecurity/Network/Protocols/HTTP.md",
-    "Cybersecurity/Network/TCP_IP.md",
-    "Cybersecurity/Network/Ports.md",
-    "Cybersecurity/Network/OSI Model Overview.md",
-    "Cybersecurity/Network/DNS.md",
+    "Pasted image 20261121001223.png",
+    "Cybersecurity/Network/Protocols/UDP.md",
+    "Pasted image 20261120235554.png",
+    "Cybersecurity/Network/OSI/Transport Layer.md",
     "Cybersecurity/Network/Protocols/TCP.md",
     "Cybersecurity/Network/Protocols/IP.md",
+    "Cybersecurity/Network/OSI/OSI Model Overview.md",
+    "Cybersecurity/Network/Ports.md",
+    "Cybersecurity/Network/OSI/Application Layer.md",
+    "Cybersecurity/Network/OSI/TCP_IP.md",
+    "Cybersecurity/Network/OSI",
+    "Cybersecurity/Network/DNS.md",
     "Cybersecurity/Network/Protocols/ICMP.md",
-    "Transport Layer.md",
-    "Cybersecurity/Network/Application Layer.md",
+    "Cybersecurity/Network/Protocols/HTTP.md",
+    "Excalidraw/Drawing 2026-11-20 17.54.50.excalidraw.md",
+    "Untitled.base",
+    "Excalidraw",
+    "Cybersecurity/commands/cut.md",
+    "Cybersecurity/commands/awk.md",
+    "Imported files/Pasted image 20261109170851.png",
+    "Cybersecurity/Linux file permission.md",
     "Cybersecurity/Network/Untitled.md",
     "Imported files/Pasted image 20261109222733.png",
     "Imported files/Pasted image 20261109221837.png",
@@ -204,16 +242,13 @@
     "Imported files/Pasted image 20261109170947.png",
     "Imported files/Pasted image 20261108190113.png",
     "HTTP/HTTPS.md",
-    "Cybersecurity/commands/cut.md",
     "Cybersecurity/Network",
-    "Cybersecurity/commands/awk.md",
     "Cybersecurity/commands",
     "Cybersecurity/tools/tcpdump.md",
     "Cybersecurity/tools",
     "Personal/Commands.md",
     "Personal/CachyOS Caelestia.md",
     "Imported files/Pasted image 20261108190517.png",
-    "Imported files/Pasted image 20261108190155.png",
     "HTTP",
     "Personal/How to git.md",
     "Style_Lessons in Clarity and Grace/Untitled.md",
@@ -221,12 +256,7 @@
     "Code/How to git.md",
     "Cybersecurity/Network/Protocols",
     "Code/Using poetry to make a virtual environment.md",
-    "Code/Setup pytorch with CUDA.md",
-    "Job.md",
     "Style_Lessons in Clarity and Grace",
-    "Imported files",
-    "Entry Job",
-    "Cybersecurity",
-    "nmap"
+    "Imported files"
   ]
 }
