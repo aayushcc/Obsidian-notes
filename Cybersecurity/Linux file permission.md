@@ -45,3 +45,8 @@ Special permissions
 
 ![[Pasted image 20260919181305.png]]
 the special permission is written before all others (i think)
+
+
+
+
+test

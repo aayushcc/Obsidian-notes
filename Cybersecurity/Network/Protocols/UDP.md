@@ -1,5 +1,6 @@
 A transport layer protocol that only provides process-to-process communication and error checking, making it an unreliable protocol.
 
+With UDP there is no handshaking between sending and receiving transport-layer entities before sending a segment. For this reason, UDP is said to be connectionless.
 # Connectionless Multiplexing and Demultiplexing with UDP
 
 ## 1. UDP Port Assignment
@@ -120,3 +121,14 @@ This allows Host B to send its response back to the correct application socket o
 - The source port provides part of the return address, allowing applications to reply.
     
 - UDP is connectionless: it does not establish a connection before sending data.
+
+
+
+# UDP segment structure
+
+
+![[Pasted image 20261124145421.png]]
+
+The length field specifies the length of the UDP segment, including the header, in bytes.
+The checksum is used by the receiving host to check whether errors have been introduced into the segment.
+

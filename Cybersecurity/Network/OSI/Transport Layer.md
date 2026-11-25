@@ -121,4 +121,4 @@ When a segment arrives at the destination host:
     
 - These operations are necessary whenever multiple applications share a transport-layer protocol.
     
-- Both UDP and TCP perform multiplexing and demultiplexing, but their demultiplexing mechanisms differ.
+- Both [[UDP]] and [[TCP]] perform multiplexing and demultiplexing, but their demultiplexing mechanisms differ.

@@ -6,9 +6,7 @@ Further-more, because hostnames can consist of variable-length alphanumeric
 characters, they would be difficult to process by routers. For these reasons,
 hosts are also identified by so-called [[IP]] addresses.
 
-The DNS is (1) a distributed database implemented in a hierar-
-chy of DNS servers, and (2) an application-layer protocol that allows hosts to
-query the distributed database. 
+The DNS is (1) a distributed database implemented in a hierarchy of DNS servers, and (2) an application-layer protocol that allows hosts to query the distributed database. 
 
 The DNS protocol runs over UDP and uses port 53.
 
@@ -299,15 +297,16 @@ In fact, because of DNS caching, root DNS servers are bypassed for all but a ver
 
 DNS doesn't only map hostnames to IP addresses. It stores different types of records.
 
-|Record|Purpose|
-|---|---|
-|A|Maps hostname to IPv4 address|
-|AAAA|Maps hostname to IPv6 address|
-|CNAME|Maps an alias to its canonical hostname|
-|MX|Identifies mail servers for a domain|
-|NS|Identifies authoritative DNS servers|
-|TXT|Stores text information, often used for domain verification and email authentication|
-|PTR|Maps an IP address back to a hostname (reverse DNS lookup)|
+| Record | Purpose                                                                              |
+| ------ | ------------------------------------------------------------------------------------ |
+| A      | Maps hostname to IPv4 address                                                        |
+| AAAA   | Maps hostname to IPv6 address                                                        |
+| CNAME  | Maps an alias to its canonical hostname                                              |
+| MX     | Identifies mail servers for a domain                                                 |
+| NS     | Identifies authoritative DNS servers                                                 |
+| TXT    | Stores text information, often used for domain verification and email authentication |
+| PTR    | Maps an IP address back to a hostname (reverse DNS lookup)                           |
+|        |                                                                                      |
 
 
 ![[Pasted image 20261109222733.png]]for later>

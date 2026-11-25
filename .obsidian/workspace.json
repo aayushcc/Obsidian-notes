@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "9bf990a96bf68aff",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Cybersecurity/Network/Protocols/TCP.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "TCP"
-            }
-          },
-          {
             "id": "b6e945c97a63ab75",
             "type": "leaf",
             "state": {
@@ -36,21 +22,20 @@
             }
           },
           {
-            "id": "fa152b7bd4eb8756",
+            "id": "98fb28767b8a33de",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cybersecurity/Network/Ports.md",
+                "file": "Cybersecurity/Network/Protocols/TCP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ports"
+              "title": "TCP"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -84,7 +69,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "path:",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -212,51 +197,50 @@
   },
   "active": "b6e945c97a63ab75",
   "lastOpenFiles": [
-    "Pasted image 20261121001223.png",
-    "Cybersecurity/Network/Protocols/UDP.md",
-    "Pasted image 20261120235554.png",
-    "Cybersecurity/Network/OSI/Transport Layer.md",
+    "Untitled 1.base",
+    "Excalidraw/Three way Handshake.md",
     "Cybersecurity/Network/Protocols/TCP.md",
+    "Pasted image 20261125234816.png",
+    "Pasted image 20261125234751.png",
+    "Pasted image 20261125234743.png",
+    "Pasted image 20261125234656.png",
+    "Pasted image 20261125233712.png",
+    "Imported files/Pasted image 20261106165116.png",
+    "Pasted image 20261125223051.png",
+    "Imported files/Pasted image 20261108190113.png",
+    "Imported files/Pasted image 20261108190517.png",
+    "Imported files/Pasted image 20261109170851.png",
     "Cybersecurity/Network/Protocols/IP.md",
-    "Cybersecurity/Network/OSI/OSI Model Overview.md",
-    "Cybersecurity/Network/Ports.md",
-    "Cybersecurity/Network/OSI/Application Layer.md",
-    "Cybersecurity/Network/OSI/TCP_IP.md",
-    "Cybersecurity/Network/OSI",
+    "The TCP Connection.md",
+    "Cybersecurity/Network/Protocols/UDP.md",
     "Cybersecurity/Network/DNS.md",
-    "Cybersecurity/Network/Protocols/ICMP.md",
+    "Cybersecurity/Network/OSI/Transport Layer.md",
+    "Cybersecurity/Network/Ports.md",
+    "Cybersecurity/Network/OSI/TCP_IP.md",
     "Cybersecurity/Network/Protocols/HTTP.md",
+    "Cybersecurity/Network/OSI/OSI Model Overview.md",
+    "Cybersecurity/Network/OSI/Application Layer.md",
+    "Cybersecurity/Linux file permission.md",
     "Excalidraw/Drawing 2026-11-20 17.54.50.excalidraw.md",
     "Untitled.base",
-    "Excalidraw",
-    "Cybersecurity/commands/cut.md",
-    "Cybersecurity/commands/awk.md",
-    "Imported files/Pasted image 20261109170851.png",
-    "Cybersecurity/Linux file permission.md",
-    "Cybersecurity/Network/Untitled.md",
-    "Imported files/Pasted image 20261109222733.png",
-    "Imported files/Pasted image 20261109221837.png",
-    "Imported files/Pasted image 20261109185443.png",
-    "Imported files/Pasted image 20261109171500.png",
-    "Imported files/Pasted image 20261109171436.png",
-    "Imported files/Pasted image 20261109170947.png",
-    "Imported files/Pasted image 20261108190113.png",
-    "HTTP/HTTPS.md",
-    "Cybersecurity/Network",
-    "Cybersecurity/commands",
-    "Cybersecurity/tools/tcpdump.md",
-    "Cybersecurity/tools",
+    "Code/Using poetry to make a virtual environment.md",
+    "Code/Setup pytorch with CUDA.md",
+    "Personal/The grub incident.md",
+    "Personal/How to git.md",
     "Personal/Commands.md",
     "Personal/CachyOS Caelestia.md",
-    "Imported files/Pasted image 20261108190517.png",
-    "HTTP",
-    "Personal/How to git.md",
     "Style_Lessons in Clarity and Grace/Untitled.md",
-    "Code/Commands.md",
-    "Code/How to git.md",
+    "Personal/Daily Stoicism/2025-05-26 You are a little soul carrying around a corpse..md",
+    "Personal/Daily Stoicism/2025-05-22 Never let the future disturb you. You will meet it, if you have to, with the same weapons of reason which today arm you against the present..md",
+    "Personal/Daily Stoicism/2025-05-17 Anger and the sorrow it produces are far more harmful than the things which make us angry..md",
+    "Personal/Daily Stoicism/2025-05-15 There are a few men whom slavery hold fast, but there are many more who hold fast to slavery..md",
+    "Cybersecurity/Network/OSI",
+    "Excalidraw",
+    "Cybersecurity/Network",
+    "Cybersecurity/commands",
+    "Cybersecurity/tools",
+    "HTTP",
     "Cybersecurity/Network/Protocols",
-    "Code/Using poetry to make a virtual environment.md",
-    "Style_Lessons in Clarity and Grace",
-    "Imported files"
+    "Style_Lessons in Clarity and Grace"
   ]
 }
