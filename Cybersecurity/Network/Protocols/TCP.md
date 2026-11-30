@@ -133,7 +133,7 @@ and pass the data to the network layer.
 
 ![[Pasted image 20261125171442.png]]
 
-*#MSS* -> Is the maximum size of the data that be stored on the data field of our later 4 segment
+*#MSS* -> Is the maximum size of the data that be stored on the data field of our layer 4 segment
 *MTU* -> Is the maximum size of the datagram for layer 3, so an IP packet's maximum size.
 
 ![[Pasted image 20261125172118.png]]
@@ -151,7 +151,7 @@ When a file is sent, the data typically is separated into chunks of size #MSS, e
 Source and destination ports with checksum are pretty self-explanatory.
  TCP segment header alsocontains the following fields:
 
-- The 32-bit sequence number field and the 32-bit acknowledgment number field are used by the TCP sender and receiver in implementing a reli- able data transfer service, as discussed below.
+- The 32-bit sequence number field and the 32-bit acknowledgment number field are used by the TCP sender and receiver in implementing a reliable data transfer service, as discussed below.
 
 - The 16-bit receive window field is used for flow control. We will see shortly that it is used to indicate the number of bytes that a receiver is willing to accept.
 
@@ -175,91 +175,43 @@ As we see in the diagram above, the first segment has the sequence number 0, Ass
 
 Recall that TCP is full-duplex, so that Host A may be receiving data from Host B while it sends data to Host B (as part of the same TCP connection). Each of the segments that arrive from Host B has a sequence number for the data flowing from B to A. The acknowledgment number that HostA puts in its segment is the sequence number of the next byte Host A is expecting from Host B. 
 
-Example: Suppose that Host A has received all bytes numbered 0 through 535 from
-B and suppose that it is about to send a segment to Host B. Host A is waiting
-for byte 536 and all the subsequent bytes in Host B’s data stream. So Host A
-puts 536 in the acknowledgment number field of the segment it sends to B.
+Example: Suppose that Host A has received all bytes numbered 0 through 535 from B and suppose that it is about to send a segment to Host B. Host A is waiting for byte 536 and all the subsequent bytes in Host B’s data stream. So Host A puts 536 in the acknowledgment number field of the segment it sends to B.
 
-(IMP) As another example, suppose that Host A has received one segment from
-Host B containing bytes 0 through 535 and another segment containing bytes
-900 through 1,000. For some reason Host A has not yet received bytes 536
-through 899. In this example, Host A is still waiting for byte 536 (and beyond)
-in order to re-create B’s data stream. Thus, A’s next segment to B will contain
-536 in the acknowledgment number field. Because TCP only acknowledges
-bytes up to the first missing byte in the stream, TCP is said to provide cumula-
-tive acknowledgments.
+(IMP) As another example, suppose that Host A has received one segment from Host B containing bytes 0 through 535 and another segment containing bytes 900 through 1,000. For some reason Host A has not yet received bytes 536 through 899. In this example, Host A is still waiting for byte 536 (and beyond) in order to re-create B’s data stream. Thus, A’s next segment to B will contain 536 in the acknowledgment number field. Because TCP only acknowledges bytes up to the first missing byte in the stream, TCP is said to provide cumulative acknowledgments.
 
 This last example also brings up an important but subtle issue. Host A
-received the third segment (bytes 900 through 1,000) before receiving the sec-
-ond segment (bytes 536 through 899). Thus, the third segment arrived out of
-order. The subtle issue is: What does a host do when it receives out-of-order
-segments in a TCP connection? Interestingly, the TCP RFCs do not impose any
-rules here and leave the decision up to the programmers implementing a TCP
-implementation. There are basically two choices: either (1) the receiver imme-
-diately discards out-of-order segments (which, as we discussed earlier, can
-simplify receiver design), or (2) the receiver keeps the out-of-order bytes and
-waits for the missing bytes to fill in the gaps. Clearly, the latter choice is more
-efficient in terms of network bandwidth, and is the approach taken in practice.
+received the third segment (bytes 900 through 1,000) before receiving the second segment (bytes 536 through 899). Thus, the third segment arrived out of order. The subtle issue is: What does a host do when it receives out-of-order segments in a TCP connection? Interestingly, the TCP RFCs do not impose any rules here and leave the decision up to the programmers implementing a TCP implementation. There are basically two choices: either (1) the receiver immediately discards out-of-order segments (which, as we discussed earlier, can
+simplify receiver design), or (2) the receiver keeps the out-of-order bytes and waits for the missing bytes to fill in the gaps. Clearly, the latter choice is more efficient in terms of network bandwidth, and is the approach taken in practice.
 
 
 ### Estimating the Round-Trip Time
 
 RTT is the time between when a segment is sent (Passes to the layer below) and an acknowledgement is received.
+
 It's calculated as sample RTT denoted by SampleRTT. It's only calculated for one segment at a time(that is also unacknowledged), not for every transmitted segment.
 
 Now, a variable EstimatedRTT is calculated to account for the varying nature of SampleRTT and is calculated as it's average after recieving every SampleRTT.
 
-EstimatedRTT is a weighted average of the SampleRTT values.
-As discussed in a homework problem at the end of this chapter, this weighted
-average puts more weight on recent samples than on old samples. This is natu-
-ral, as the more recent samples better reflect the current congestion in the
-network. In statistics, such an average is called an exponential weighted
-moving average (EWMA). The word “exponential” appears in EWMA because
-the weight of a given SampleRTT decays exponentially fast as the updates
-proceed. 
+EstimatedRTT is a weighted average of the SampleRTT values. This weighted average puts more weight on recent samples than on old samples. This is natural, as the more recent samples better reflect the current congestion in the network. In statistics, such an average is called an exponential weighted moving average (EWMA). The word “exponential” appears in EWMA because the weight of a given SampleRTT decays exponentially fast as the updates proceed. 
 
 ![[Pasted image 20261125181758.png]]
 
-In addition to having an estimate of the RTT, it is also valuable to have a
-measure of the variability of the RTT. [RFC 6298] defines the RTT variation,
-DevRTT, as an estimate of how much SampleRTT typically deviates from
-EstimatedRTT.
+In addition to having an estimate of the RTT, it is also valuable to have a measure of the variability of the RTT. [RFC 6298] defines the RTT variation, DevRTT, as an estimate of how much SampleRTT typically deviates from EstimatedRTT.
 
-Note that DevRTT is an EWMA of the difference between SampleRTT
-and EstimatedRTT. If the SampleRTT values have little fluctuation, then
-DevRTT will be small; on the other hand, if there is a lot of fluctuation, DevRTT
-will be large.
+Note that DevRTT is an EWMA of the difference between SampleRTT and EstimatedRTT. If the SampleRTT values have little fluctuation, then DevRTT will be small; on the other hand, if there is a lot of fluctuation, DevRTT will be large.
 
 ### Setting and Managing the Retransmission Timeout Interval
 
-The timeout is used for re-transmitting segments that are considered lost. Simply by logic, the timeout should be equal or greater then equal to  EstimatedRTT, or unnecessary retransmissions would be sent. But the time-
-out interval should not be too much larger than EstimatedRTT; otherwise,
-when a segment is lost, TCP would not quickly retransmit the segment, lead-
-ing to large data transfer delays. It is therefore desirable to set the timeout
-equal to the EstimatedRTT plus some margin. The margin should be large
-when there is a lot of fluctuation in the SampleRTT values; it should be small
-when there is little fluctuation. The value of DevRTT should thus come into
-play here. All of these considerations are taken into account in TCP’s method
-for determining the retransmission timeout interval:
+The timeout is used for re-transmitting segments that are considered lost. Simply by logic, the timeout should be equal or greater then equal to  EstimatedRTT, or unnecessary retransmissions would be sent. But the time-out interval should not be too much larger than EstimatedRTT; otherwise, when a segment is lost, TCP would not quickly retransmit the segment, leading to large data transfer delays. It is therefore desirable to set the timeout
+equal to the EstimatedRTT plus some margin. The margin should be large when there is a lot of fluctuation in the SampleRTT values; it should be small when there is little fluctuation. The value of DevRTT should thus come into play here. All of these considerations are taken into account in TCP’s method or determining the retransmission timeout interval:
 
 TimeoutInterval = EstimatedRTT + 4 · DevRTT
 
 TCP also uses pipelining, allowing the sender to have multiple transmit-
-ted but yet-to-be-acknowledged segments outstanding at any given time. We
-saw earlier that pipelining can greatly improve a session’s throughput when
-the ratio of the segment size to round-trip delay is small. The specific number
-of outstanding, unacknowledged segments that a sender can have is deter-
-mined by TCP’s flow-control and congestion-control mechanisms. TCP flow
-control is discussed at the end of this section; TCP congestion control is dis-
-cussed in Section 3.7. For the time being, we must simply be aware that the
-TCP sender uses pipelining.
-An initial TimeoutInterval value of 1 second is recommended [RFC
-6298]. Also, when a timeout occurs, the value of TimeoutInterval is
+ted but yet-to-be-acknowledged segments outstanding at any given time. We saw earlier that pipelining can greatly improve a session’s throughput when the ratio of the segment size to round-trip delay is small. The specific number of outstanding, unacknowledged segments that a sender can have is determined by TCP’s flow-control and congestion-control mechanisms. For the time being, we must simply be aware that the TCP sender uses pipelining.
 
-doubled to avoid a premature timeout occurring for a subsequent segment that
-will soon be acknowledged. However, as soon as a segment is received and
-EstimatedRTT is updated, the TimeoutInterval is again computed using
-the formula above.
+An initial TimeoutInterval value of 1 second is recommended [RFC
+6298]. Also, when a timeout occurs, the value of TimeoutInterval is doubled to avoid a premature timeout occurring for a subsequent segment that will soon be acknowledged. However, as soon as a segment is received and EstimatedRTT is updated, the TimeoutInterval is again computed using the formula above.
 
 
 # Flow Control
@@ -303,7 +255,7 @@ The receive window, denoted rwnd is set to the amount of spare room in
 the buffer:
 rwnd = RcvBuffer – \[LastByteRcvd – LastByteRead]
 
-Since, the spare window is changing the variable rwnd is dynamic. The receiving side sends the current rwnd to the sender in the Receive window segment of the TCP header.
+Since, the spare window is changing the variable rwnd is dynamic. The receiving side sends the current rwnd to the sender in the *Receive window* segment of the TCP header.
 
 Initially, Host B sets rwnd = RcvBuffer. Note that to pull this off, Host B must keep track of several connection-specific variables.
 
@@ -336,7 +288,7 @@ A faster way exists:
 
 #### **1. First connection: Obtain a Fast Open cookie**
 
-1. The client establishes a normal TCP connection and requests a Fast Open cookie by sending a SYN with an empty Fast Open cookie field.
+1. The client establishes a normal TCP connection and requests a Fast Open cookie by sending a SYN with an empty Fast Open cookie field (It uses the options field).
     
 2. The server generates a cookie and returns it in its SYN-ACK.
     
@@ -490,3 +442,6 @@ this point, all the resources in the two hosts are now deallocated.
 **Limitation:** SYN cookies mitigate resource exhaustion caused by half-open connections. They do not prevent attackers from overwhelming network bandwidth or consuming processing resources with excessive incoming traffic.
 
 **Remember:** SYN cookies do not eliminate the TCP three-way handshake. They change how the server manages resources during that handshake.
+
+
+# Congestion Control (skipped)

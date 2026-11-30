@@ -30,3 +30,6 @@ For example, if type == 3, code may specify why.
 
 example:
 ![[Pasted image 20261106132234.png]]
+
+
+![[Pasted image 20261130224112.png]]

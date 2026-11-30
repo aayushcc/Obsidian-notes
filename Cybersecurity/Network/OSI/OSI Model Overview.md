@@ -2,7 +2,7 @@
     
 - **Data Link Layer:** It basically handles communication of data between two devices by framing the data stream into manageable chunks, handling the addressing (main is MAC addressing, P2P and other types use different ways), from which device to which to send, and helping with the flow, and definitely with the error.
     
-- **Network Layer:** The network layer is concerned with concepts such as routing, forwarding, and addressing. IP addressing is the most important example, each node looks at the destination, decides which path to forward the packet through by its own decision with using the routing table.
+- **[[Network Layer]]:** The network layer is concerned with concepts such as routing, forwarding, and addressing. IP addressing is the most important example, each node looks at the destination, decides which path to forward the packet through by its own decision with using the routing table.
 
 A transport-layer protocol provides logical communication
 between processes running on different hosts, a network-layer protocol pro-

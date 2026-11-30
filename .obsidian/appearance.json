@@ -1,5 +1,7 @@
 {
   "cssTheme": "Obsidianite",
-  "theme": "obsidian",
-  "showRibbon": true
+  "theme": "system",
+  "showRibbon": true,
+  "accentColor": "#53563e",
+  "interfaceFontFamily": "JetBrains Mono NL"
 }

@@ -41,7 +41,7 @@ Book im reading:
 *Datagram* -> network layer packet
 
 Extending host-to-host delivery to process-to-process delivery is called
-­**transport-layer multiplexing and demultiplexing**. [[IP]] is host to host service and Transport layer protocols extend that service to process to process.
+­**transport-layer multiplexing and demultiplexing**. IP is host to host service and Transport layer protocols extend that service to process to process.
 
 
 # Transport-Layer Multiplexing and Demultiplexing
