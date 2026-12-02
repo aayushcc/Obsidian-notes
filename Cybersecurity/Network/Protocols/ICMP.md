@@ -32,4 +32,6 @@ example:
 ![[Pasted image 20261106132234.png]]
 
 
-![[Pasted image 20261130224112.png]]
+![[Pasted image 20261130224112.png|700]]
+
+ping and traceroute are implemented using ICMP.
