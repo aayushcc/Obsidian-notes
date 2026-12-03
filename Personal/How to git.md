@@ -1,3 +1,13 @@
+ssh -T git@github.com   To test the ssh connection ( for arch I have a passphrase stored in bitwarden)
+
+ssh-keygen -lf thePublicKeyFile.pub     -> this output should match one of the ssh key hash value shown in ssh page in my github settings
+
+## add ssh agent
+eval (ssh-agent -c) -> starts a temporary ssh agent
+ssh-add ~/.ssh/github-personal   -> the file should be my personal key
+
+
+
 
 Push:
 cd ~/Documents/Obsidian-notes
