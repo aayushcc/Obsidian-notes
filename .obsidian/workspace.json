@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "80776c74c918dcbc",
+        "id": "82205e566135ce5e",
         "type": "tabs",
         "children": [
           {
-            "id": "10f84e24a88f0a6b",
+            "id": "03bdd5b4a849fe01",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -181,8 +181,24 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "10f84e24a88f0a6b",
+  "active": "03bdd5b4a849fe01",
   "lastOpenFiles": [
+    "Systems/Linux Boot Process.md",
+    "Pasted image 20261208082338.png",
+    "Untitled 1.base",
+    "Untitled.base",
+    "Untitled/Untitled.md",
+    "Systems/Systems engineering by MATLAB.md",
+    "Untitled",
+    "Imported files/Pasted image 20261207093650.png",
+    "Imported files/Pasted image 20261207133242.png",
+    "Imported files/Pasted image 20261207122638.png",
+    "Imported files/Pasted image 20261207122339.png",
+    "Imported files/Pasted image 20261207150016.png",
+    "Imported files/Pasted image 20261207145722.png",
+    "Imported files/Pasted image 20261207145133.png",
+    "Imported files/Pasted image 20261207142446.png",
+    "Imported files/Pasted image 20261207135705.png",
     "pwn.college/How to do challenges.md",
     "Personal/The grub incident.md",
     "Personal/Untitled.md",
@@ -198,11 +214,6 @@
     "Personal/Daily Stoicism/2025-05-30 The mind that is anxious about future events is miserable..md",
     "Personal/Daily Stoicism/2025-05-18 Do not waste the remainder of thy life in thoughts about others, when thou dost not refer thy thoughts to some object of common utility..md",
     "Personal/Daily Stoicism/2025-05-15 There are a few men whom slavery hold fast, but there are many more who hold fast to slavery..md",
-    "Systems/Systems engineering by MATLAB.md",
-    "Pasted image 20261206102224.png",
-    "Pasted image 20261206101055.png",
-    "Pasted image 20261206101024.png",
-    "Systems/Linux Boot Process.md",
     "Systems/Proposals.md",
     "Personal/How to git.md",
     "Excalidraw/Three way Handshake.md",
@@ -211,23 +222,11 @@
     "Cybersecurity/Network/Protocols/HTTP.md",
     "Cybersecurity/Network/OSI/Application Layer.md",
     "Systems",
-    "Imported files/Pasted image 20261204102141.png",
-    "Imported files/Pasted image 20261204101715.png",
-    "Imported files/Pasted image 20261204095427.png",
-    "Imported files/Pasted image 20261204094848.png",
-    "Imported files/Pasted image 20261203143349.png",
-    "Imported files/Pasted image 20261203114504.png",
-    "Code/C++.md",
     "pwn.college",
-    "Imported files/Pasted image 20261201133223.png",
-    "Cybersecurity/Network/OSI/Data Link Layer.md",
     "Untitled 3.base",
     "Untitled 2.base",
-    "Untitled 1.base",
-    "Untitled.base",
     "Cybersecurity/Network/OSI",
     "Excalidraw",
-    "Cybersecurity/Network",
-    "Cybersecurity/commands"
+    "Cybersecurity/Network"
   ]
 }
